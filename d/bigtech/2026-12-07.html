@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · 大厂 AI 动态 · 2026-12-07 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261207143043">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html" class="active">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🏛️ 大厂 AI 动态 · 2026-12-07</div>
+  <h1>Curio · 大厂 AI 动态 · 2026-12-07</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 4 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是 Nvidia 的治理危机：黄仁勋被董事会重新任命为 CEO 后，国会两党轮番质询、季度财报因内控重大缺陷延期、PwC 审计被指不再可靠，这一连串事件已经从公司治理问题升级为国家级风险。另一条线是 TSMC 的 C.C. Wei 当面点名 ASML、Lam、Applied Materials——晶圆供给已经卡在设备端，AI 算力的瓶颈从需求侧移到了制造侧。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>3. Vibe-coding 创业公司 Anything 关停 AI app builder，一年前估值刚过 1 亿美元</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐ · <em>Jagmeet Singh</em></p>
+<p>Anything 通知其 app 构建客户迁移到竞争对手 Replit，距离它达到 1 亿美元估值大约一年。这是 vibe coding 赛道第一起有明确估值坐标的关停案例。它值得注意的地方不是又一家公司死了，而是「自然语言生成 app」这个品类在商业化上的天花板开始显形——用户愿意试，但不愿意持续付费。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anything 已关停其 AI app builder 产品</td>
+<td>关停的具体原因（现金流、留存、成本）未公开</td>
+</tr>
+<tr>
+<td>公司建议客户迁移至 Replit</td>
+<td>1 亿美元估值是股权融资还是二级交易价格，报道未明确</td>
+</tr>
+<tr>
+<td>关停发生在达到 1 亿美元估值约一年后</td>
+<td>该品类整体是否进入整合期，单一样本不足以定论</td>
+</tr>
+<tr>
+<td>vibe coding 赛道近期有多款工具在功能上高度同质</td>
+<td>迁移客户的留存率与付费转化仍未知</td>
+</tr>
+<tr>
+<td>Replit 成为承接其客户的指定去向</td>
+<td>是否会有更多同类工具跟进关停，属推测</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你在做 content-curator 这类个人 Agent 项目，这条是反面教材：工具层的护城河比想象中浅，纯「生成」能力很快被模型厂商和大平台吃掉。把价值放在工作流、数据积累和长期使用习惯上，而不是「一句话生成」这个卖点。</p>
+<hr />
+<h3>4. Apple 可能为 AI agent 建一个 App Store，Siri 的第三方扩展或走分发渠道</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐ · <em>Terrence O’Brien</em></p>
+<p>报道称 Apple 正把 Siri 改造成完整的 agentic 聊天机器人，并计划接入第三方服务；此前外界猜测这些第三方扩展会以某种商店形式分发。如果成立，这会是 agent 第一次被平台方当作「应用」来管理和抽成。对做 Agent 的人来说，分发规则比模型能力更值得盯。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apple 正在将 Siri 改造为具备 agent 能力的对话产品</td>
+<td>「AI agent App Store」目前仍是推测，不是官方发布</td>
+</tr>
+<tr>
+<td>公司计划让 Siri 接入第三方服务</td>
+<td>第三方 agent 的审核标准与权限边界完全未知</td>
+</tr>
+<tr>
+<td>外界对第三方扩展的分发形式存在「AI agent 商店」的猜测</td>
+<td>是否允许 agent 自主调用其他 app 的能力，没有说法</td>
+</tr>
+<tr>
+<td>Apple 尚未公布具体的分发与抽成规则</td>
+<td>对开发者的抽成比例与上架门槛属未定事项</td>
+</tr>
+<tr>
+<td></td>
+<td>上线时间表不明</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>如果 Apple 真的把 agent 当应用来分发，你的 content-curator 未来可能有两种形态：独立服务，或作为某个平台商店里的一个 agent。现在就该想清楚你的核心资产是可迁移的（prompt、工作流、用户数据），而不是绑死在某个客户端上。</p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">YouTube 开始对「完全由 AI 生成」的音乐切断订阅分成</a> —— 平台对 AI 内容变现的规则开始收紧，对做 AI 内容的人是明确信号，但未到头条量级。
+  <em>Anthony Ha</em></li>
+<li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI 与 Anthropic 联合表态：新发现的密码学漏洞「不是即时威胁」</a> —— 两家竞争对手罕见联合发声，但内容本身是降温而非披露，信息密度有限。
+  <em>Anthony Ha</em></li>
+<li><a href="https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset">Google Antigravity 周活达 500 万，重置 Gemini 配额</a> —— agent 开发平台的真实使用数据，但来源是二手博客，需等官方口径。
+  <em>Bitvexel</em></li>
+<li><a href="https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/">Pebble 推出 75 美元戒指，把 AI agent 放到指尖</a> —— agent 硬件化的一个方向，但产品成熟度与实用性都还早。
+  <em>Ivan Mehta</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 大厂 AI 动态 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="bigtech/2026-12-07">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-07 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261207143043"></script>
+</body>
+</html>
