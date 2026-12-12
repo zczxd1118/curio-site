@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI 算力 / 半导体 · 2026-12-12 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261212190825">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html" class="active">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🔬 AI 算力 / 半导体 · 2026-12-12</div>
+  <h1>Curio · AI 算力 / 半导体 · 2026-12-12</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 5 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是 AI 资本叙事开始反向：OpenAI 11 月营收大幅低于目标、Nvidia 因内控缺陷推迟季报并收紧 GPU 销售模式、DeepSeek 传出 2500 亿美元估值 IPO 计划——钱和信任同时在被重新定价。另一条线是工程侧，Nvidia 把先进 AI 芯片从"卖"改成"租"，这会直接改变算力可得性和合规边界。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>2. Nvidia 把先进 AI 芯片从"卖"改成"租"：保留全生命周期所有权，从 Vera Rubin 开始</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐⭐ · <em>Tom's Hardware</em></p>
+<p>黄仁勋确认 Nvidia 将对区域云厂商改为出租 AI 系统而非出售，芯片所有权在整个使用寿命内留在 Nvidia 手里，首个适用产品是 Vera Rubin。官方口径是堵芯片走私，实质是把商业模式从一次性硬件销售改成持续收租，同时把合规责任和资产风险都留在自己账上。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nvidia 将对部分区域云厂商停止直接销售 GPU，改为提供整机系统租赁</td>
+<td>租赁定价模型未公布，是否比买断更贵取决于折旧假设</td>
+</tr>
+<tr>
+<td>Nvidia 保留芯片全生命周期所有权，首个适用平台为 Vera Rubin</td>
+<td>区域云厂商的融资能力会被削弱，中小云可能被迫退出</td>
+</tr>
+<tr>
+<td>官方理由是防止芯片转售流入中国</td>
+<td>Nvidia 资产负债表会显著变重，这是从芯片公司变成基础设施公司的关键一步</td>
+</tr>
+<tr>
+<td>此前已有四起联邦案件涉及 9.74 亿美元 Nvidia 芯片流向中国</td>
+<td>中国侧是否会转向自研或第三方渠道，需要看 2027 年出货结构</td>
+</tr>
+<tr>
+<td>美国已起诉 3 人将 Nvidia GPU 转卖给 Megaspeed</td>
+<td>对普通开发者的影响取决于云厂商是否把成本转嫁到按小时算力价格</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>如果你未来要跑本地或云端推理，留意区域云厂商的报价变化——Nvidia 收租模式大概率推高按小时 GPU 价格，但也会让二线云更愿意做长期合约。现在评估部署方案时，把"三年总成本"而不是"单卡价格"作为比较口径。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin">打开原文</a></p>
+<hr />
+<h3>4. AI Agent 从 303 款显示器固件里挖出 HDCP 私钥，破解 HDMI 加密并录下 4K Netflix</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐ · <em>Tom's Hardware</em></p>
+<p>研究者 Xusheng Li 用 AI Agent 从 303 款显示器（含 Samsung、LG）的公开固件中提取出 12 个 HDCP 2.x 私钥，成功拦截并录制 4K Netflix 内容。这是 AI Agent 第一次在真实硬件安全场景里完成"大规模固件挖掘 + 密钥提取"的完整链路，不是演示，是可复现的攻击。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究者从 303 款显示器固件的公开数据中提取出 12 个 HDCP 2.x 私钥</td>
+<td>是否已通知厂商和 HDCP 许可方，报道未说明</td>
+</tr>
+<tr>
+<td>涉及品牌包括 Samsung 和 LG</td>
+<td>撤销密钥的连锁影响（用户设备失效）可能让厂商选择不撤销</td>
+</tr>
+<tr>
+<td>成功拦截并录制 4K Netflix 视频</td>
+<td>AI Agent 在此类任务中的自动化程度和人工介入比例未披露</td>
+</tr>
+<tr>
+<td>撤销这些密钥可能导致最多 303 款显示器失去播放受保护内容的能力</td>
+<td>同类攻击能否复用到其他 DRM 体系，尚无证据</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>这是你作为 Agent 玩家最该读的一类案例：它展示了 Agent 在"大规模重复性分析 + 模式提取"上的真实杀伤力。如果你在做 content-curator，可以反向借鉴这个思路——让 Agent 对固定结构的数据源做批量抽取和异常识别，比让它写长文更有确定性收益。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">Nvidia 因内控重大缺陷推迟季报</a> —— 内控重大缺陷是财务层面的硬信号，比营收失速更值得警惕，但细节被 WSJ 付费墙挡住，放备选。
+  <em>WSJ</em></li>
+<li><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Nvidia 与 SpaceX 合作把数据中心送上太空</a> —— 话题性强但工程细节少，短期不影响你的算力决策，属于远期叙事。
+  <em>The Next Platform</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example">都柏林数据中心吃掉全城 50% 电力，爱尔兰电价登顶欧洲</a> —— AI 算力的外部性第一次以具体数字（50%、28%）呈现，是理解"算力扩张阻力"的好素材。
+  <em>Tom's Hardware</em></li>
+<li><a href="https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work">Intel 首款大 L3 缓存游戏芯片 Core Ultra 9 4970K 现身 Geekbench</a> —— 单核领先 9950X3D、多核落后，对装机有意义但对 AI 工程无直接影响。
+  <em>Tom's Hardware</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp">TSMC 与 Musk 的 TeraFab 挖角 Samsung 德州 2nm 工程师</a> —— 20 万美元年薪加股票的抢人战，是 2027 年 2nm 产能格局的早期信号。
+  <em>Tom's Hardware</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 算力 / 半导体 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="semiconductor/2026-12-12">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-12 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261212190825"></script>
+</body>
+</html>
