@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI 算力 / 半导体 · 2026-12-16 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261216145916">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html" class="active">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🔬 AI 算力 / 半导体 · 2026-12-16</div>
+  <h1>Curio · AI 算力 / 半导体 · 2026-12-16</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 4 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是“AI 基础设施的财务与政治风险”同时升温：Nvidia 因内部控制缺陷推迟季报、对华出货暂停，TSMC 宣布 220 亿美元德州扩产；同时 Anthropic 内部 Agent 数量达到员工的 8 倍，AI Agent 从演示走向大规模生产。对做 Agent 项目的你，今天该看的是“Agent 工程化”和“算力供应链的裂缝”。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>1. Anthropic 内部 Agent 数量达到员工的 8 倍：43,000 个 Agent 承担 99% 内部消息</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐⭐ · <em>Andrew Heinzman / Tom's Hardware</em></p>
+<p>Anthropic 披露其内部运行着约 43,000 个 AI Agent，是员工数量的 8 倍，这些 Agent 生成了公司 99% 的内部消息，并把原本需要数年的项目压缩到几个月完成。这不是产品发布，而是一个“Agent 原生公司”的运营样本——它说明多 Agent 协作的瓶颈已经从模型能力转向编排、权限与审计。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anthropic 内部 Agent 数量约 43,000 个，员工数约 5,000 余人，比例约 8:1</td>
+<td>“8:1”是否包含测试/临时 Agent，口径未完全公开</td>
+</tr>
+<tr>
+<td>这些 Agent 生成公司 99% 的内部消息，并参与多年度项目的执行</td>
+<td>99% 内部消息是否意味着人类决策被边缘化，尚无独立审计</td>
+</tr>
+<tr>
+<td>多 Agent 协作使部分多年期项目在数月内完成</td>
+<td>多 Agent 协作的失败率与回滚机制未披露</td>
+</tr>
+<tr>
+<td>该数据来自 Tom's Hardware 对 Anthropic 内部实践的报道</td>
+<td>该模式能否复制到非 AI 公司，仍属未知</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你应该把 content-curator 的 Agent 编排从“单 Agent + 工具”升级为“主 Agent + 子 Agent + 审计日志”的结构，并记录每次 Agent 调用的输入输出。Anthropic 的样本说明：Agent 数量不是问题，权限边界和可追溯性才是。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages">打开原文</a></p>
+<hr />
+<h3>2. Nvidia 暂停对华 AI 芯片出货并取消 RTX Pro 5500 服务器计划，同时因内控缺陷推迟季报</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐⭐ · <em>Jowi Morales / Tom's Hardware</em></p>
+<p>Nvidia 悄悄暂停了 L20、RTX Pro 5000 和 RTX Pro 6000D 对华出货，并通知客户取消原定的 RTX Pro 5500 服务器；同期公司因“内部控制重大缺陷”推迟季报。两件事叠加，说明 Nvidia 的中国业务与财务披露同时进入高压期，算力供应链的“合规折价”正在显性化。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nvidia 暂停 L20、RTX Pro 5000、RTX Pro 6000D 对华出货，未发公告</td>
+<td>暂停出货是临时合规审查还是长期战略收缩，未明确</td>
+</tr>
+<tr>
+<td>公司通知客户取消原计划的 RTX Pro 5500 服务器</td>
+<td>内控缺陷是否影响后续财报可信度，尚待审计结论</td>
+</tr>
+<tr>
+<td>Nvidia 因内部控制重大缺陷推迟季度报告</td>
+<td>中国客户是否会加速转向华为 Ascend 等替代方案，需观察</td>
+</tr>
+<tr>
+<td>美国国会就 Nvidia 对华业务与国家安全举行听证</td>
+<td>RTX Pro 5500 取消是否波及其他区域产品线，未知</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>如果你在 content-curator 里接入了任何依赖 Nvidia 云 API 或国内可购 GPU 的推理服务，今天应该检查供应商的合规声明与备选算力。Nvidia 的“合规折价”会传导到所有下游 AI 产品的成本与可用性。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county">TSMC 宣布 220 亿美元德州 Brazos County 扩产</a> —— 州政府官方公告，220 亿美元扩产，是今天最硬的半导体产能事实。
+  <em>Texas Governor's Office / HN</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor">DeepSeek V4.1-Flash 在华为 Ascend 950DT 与 Nvidia GPU 上联合训练</a> —— 国产算力混合训练的实证，模型自己写 Ascend kernel 提速 3.57 倍。
+  <em>Shane Downing / Tom's Hardware</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking">Google Antigravity 被曝 3.5 小时写 287GB 到 SSD，吃掉 20% 寿命</a> —— Agent 后台任务写放大问题的真实案例，已打补丁，值得检查你的本地 Agent。
+  <em>Andrew Heinzman / Tom's Hardware</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns">SK Hynix 拟投 31 亿美元在日本建首个封装厂与研发中心</a> —— HBM 封装产能的全球再布局，31 亿美元、放弃全晶圆厂只做后端。
+  <em>Anton Shilov / Tom's Hardware</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 算力 / 半导体 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="semiconductor/2026-12-16">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-16 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261216145916"></script>
+</body>
+</html>
