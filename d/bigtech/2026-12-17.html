@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · 大厂 AI 动态 · 2026-12-17 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261217104257">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html" class="active">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🏛️ 大厂 AI 动态 · 2026-12-17</div>
+  <h1>Curio · 大厂 AI 动态 · 2026-12-17</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 4 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号有两个：一是 Nvidia 因内控缺陷推迟季报、纽约总检察长立案调查，加上 CEO 黄仁勋在国会听证中承认更多涉外关系，AI 算力龙头的治理风险从八卦升级为财务与法律事件；二是 Anthropic 内部 AI Agent 数量已达员工 8 倍（43,000 个），同时 Google 发布首个前沿网络安全模型 Titanium。前者说明 Agent 规模化已进入「组织重构」阶段，后者说明大厂正把 Agent 能力塞进安全攻防。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>2. Anthropic 内部 AI Agent 数量达员工 8 倍：43,000 个 Agent 生成 99% 内部消息</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐⭐ · <em>Andrew Heinzman</em></p>
+<p>Anthropic 披露其内部 AI Agent 数量已达 43,000 个，是员工数的 8 倍，这些 Agent 生成了公司 99% 的内部消息，并把多年期项目压缩到数月完成。这是目前最具体的「Agent 规模化」组织样本——不是 demo，是日常运营。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anthropic 内部 AI Agent 数量为 43,000 个，员工数的 8 倍</td>
+<td>43,000 个 Agent 的统计口径（是否含定时任务、子 Agent）未公开</td>
+</tr>
+<tr>
+<td>这些 Agent 生成公司 99% 的内部消息</td>
+<td>99% 内部消息是否包含低价值通知，尚无法判断信息密度</td>
+</tr>
+<tr>
+<td>Agent 群体协作把多年期项目压缩到数月完成</td>
+<td>「多年期项目压缩到数月」缺少具体项目类型与质量评估</td>
+</tr>
+<tr>
+<td>公司称 Agent 性能提升与对群体协作的新理解是主因</td>
+<td>这种 Agent 密度是否可复制到非 AI 公司，尚属判断</td>
+</tr>
+<tr>
+<td></td>
+<td>Agent 生成 99% 消息后，人类员工的实际决策角色如何变化，未披露</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你在做 content-curator 这个个人 Agent 项目，Anthropic 的样本说明「Agent 数量 &gt; 人类数量」在组织层面已经跑通。值得你拆解的是：他们如何做 Agent 间的消息路由与权限隔离——这比单个 Agent 的 prompt 更接近你项目下一阶段的瓶颈。建议把「多 Agent 协作的消息协议」列入你的技术调研清单。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages">打开原文</a></p>
+<hr />
+<h3>3. Google 发布首个前沿网络安全专用模型 Titanium，已用于挖出关键系统零日漏洞</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐ · <em>Lucas Ropek</em></p>
+<p>Google 发布 Titanium，这是其首个专门面向网络安全的 frontier 模型，公司称已用它帮助研究人员在关键系统中发现零日漏洞。同一天，四位州总检察长表示不需要新立法就能用现有过失与公共妨害法约束前沿 AI。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google 发布 Titanium，首个专用前沿网络安全模型</td>
+<td>Titanium 的漏洞发现能力是否经过独立第三方验证，尚未披露</td>
+</tr>
+<tr>
+<td>Google 称该模型已用于发现关键系统零日漏洞</td>
+<td>该模型是否对外开放 API 或仅限内部/政府使用，未明确</td>
+</tr>
+<tr>
+<td>四位州总检察长表示可用现有法律约束前沿 AI 开发</td>
+<td>州总检察长援引现有法律的实际执法路径与判例支撑，尚属判断</td>
+</tr>
+<tr>
+<td>Google 同日宣布 Gemini Live 1 与 Gemini Live Duplex 1</td>
+<td>网络安全专用模型是否会成为大厂新的合规护城河，待观察</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>如果你在关注 Agent 的安全边界，Titanium 释放的信号是：大厂开始把「攻防能力」做成专用模型，而不是通用模型的附属功能。这对你的 content-curator 项目有直接参考——Agent 的权限控制与审计日志，未来可能比模型本身更值钱。建议留意 Titanium 是否开放 API，那会是安全 Agent 工具链的新入口。</p>
+<p>📺 <a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview">OpenAI 认为 AI Agent 需要变得更简单</a> —— OpenAI Agent 负责人访谈，讲 Agent 从「实验年」到「部署年」的转向，契合你偏好的名人访谈。
+  <em>Hayden Field</em></li>
+<li><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">前 OpenAI/Anthropic 研究员指控两家公司为竞争压低安全标准</a> —— 宣誓证词指向商业压力与员工激励如何影响安全决策，是理解大厂安全叙事的关键材料。
+  <em>Rebecca Bellan</em></li>
+<li><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/">Cyera 融资 10 亿美元，专做 Agent 安全监控，估值 200 亿</a> —— Agent 安全赛道单笔 10 亿美元融资，说明「监控 Agent 行为」正在变成独立品类。
+  <em>Lucas Ropek</em></li>
+<li><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">Meta 的 Muse 登陆美国 AI 眼镜，支持自定义唤醒词与跨设备对话</a> —— Muse 从手机 Agent 延伸到眼镜，跨设备上下文延续是 Agent 产品化的新样本。
+  <em>Sarah Perez</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 大厂 AI 动态 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="bigtech/2026-12-17">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-17 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261217104257"></script>
+</body>
+</html>
