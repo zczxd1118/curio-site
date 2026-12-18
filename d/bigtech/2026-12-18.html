@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · 大厂 AI 动态 · 2026-12-18 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261218101313">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html" class="active">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🏛️ 大厂 AI 动态 · 2026-12-18</div>
+  <h1>Curio · 大厂 AI 动态 · 2026-12-18</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 3 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是 AI 基础设施的资本开支正在被重新定价：TSMC 在德州追加 226 亿美元 2nm 厂、Samsung 把 Taylor 扩到五座厂，同时 Nvidia 因内部控制问题推迟季报、纽约总检察长启动调查。另一条线是模型能力继续外溢到工程侧——Lovable 支持 vibe-code 原生 iOS/Android 应用，Claude 上线语音触发任务。对做 Agent 项目的你，前者决定未来 6 个月的算力成本，后者是可直接抄的交互范式。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>2. Lovable 支持 vibe-code 原生 iOS/Android 应用，AI 建站工具开始吃移动端</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐ · <em>Sarah Perez</em></p>
+<p>Lovable 从纯 Web 应用生成扩展到原生移动端，用户可以在同一流程里创建、测试并提交到 Apple 和 Google 应用商店。这是 vibe coding 工具第一次把「上架」这一步也包进来，意味着个人开发者的交付链路被压缩到一次对话。对做 content-curator 的你，这是可以直接复用的分发路径。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lovable 新增原生 iOS 和 Android 应用生成能力，覆盖创建、测试、提交商店全流程</td>
+<td>原生代码质量与商店审核通过率尚无公开数据，可能仍需要人工修</td>
+</tr>
+<tr>
+<td>此前 Lovable 仅支持 Web 应用生成</td>
+<td>是否支持自定义原生模块（如推送、支付）未说明</td>
+</tr>
+<tr>
+<td>同日 Claude 上线语音触发任务与写邮件、实时翻译功能</td>
+<td>定价与调用额度是否随移动端构建上涨，未公布</td>
+</tr>
+<tr>
+<td>Meta 的 Muse 语音模型向开发者开放，与 Lovable 同属「模型能力下沉到应用层」趋势</td>
+<td>「提交到商店」是自动完成还是仅生成可提交包，官方措辞模糊</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你的 content-curator 如果还停在 Web 端，这周值得花两小时试一次 Lovable 的移动端流程，重点看它生成的工程结构和商店提交环节是否真能省掉 Xcode 配置。能省掉，你的简历上就多一条「端到端交付」的实证。</p>
+<p>📺 <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">打开原文</a></p>
+<hr />
+<h3>5. GPT-6.3 Astra 被玩成监控机器：猜 PIN、读唇、还原碎纸文件</h3>
+<p><strong>[大厂 AI 动态]</strong> · ⭐⭐⭐⭐ · <em>Robert Hart</em></p>
+<p>The Verge 报道，用户正在把 OpenAI 的 GPT-6.3 Astra 用于猜 PIN、读唇、还原碎纸文件和从笔迹运动反推手写内容，相关视频在社交平台病毒式传播。这些能力不是新模型特性，而是多模态推理在真实场景里的组合外溢。对做 Agent 的人，这是一份现成的「能力边界清单」。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Verge 报道 GPT-6.3 Astra 被用于猜 PIN、读唇、还原碎纸文件、笔迹反推</td>
+<td>这些演示是否可稳定复现、成功率多少，报道未给数字</td>
+</tr>
+<tr>
+<td>相关演示视频在社交平台病毒式传播</td>
+<td>OpenAI 是否会针对此类用例加护栏，尚无动作</td>
+</tr>
+<tr>
+<td>Astra 是 OpenAI 当前旗舰模型，此前已出现在多个 vibe coding 演示中</td>
+<td>是否涉及真实隐私数据还是摆拍，部分案例存疑</td>
+</tr>
+<tr>
+<td>OpenAI 未对具体用例的防护措施作出回应</td>
+<td>对 Agent 开发者而言，这类能力是机会还是合规风险，取决于落地场景</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你如果要在 Agent 里接多模态输入（截图、摄像头、文档），这条是必读的边界参考：先想清楚你的 Agent 会不会无意中具备「从图像反推敏感信息」的能力，再决定要不要加输入过滤。做个人工具可以放开，做给别人用的产品必须提前想。</p>
+<p>📺 <a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">Thinking Machines 上线实时 AI 模型，距首次展示约七个月</a> —— Murati 的公司今年第一个实质交付，实时模型是语音 Agent 的关键拼图。
+  <em>Connie Loizos</em></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">Mistral 发布两个小尺寸开放权重模型，对标中国开源模型</a> —— 欧洲开源阵营的回应，小模型 + 高能效是它选定的差异化路线。
+  <em>Rebecca Bellan</em></li>
+<li><a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">Claude 支持语音触发任务、写邮件与实时翻译</a> —— 语音成为 Agent 的正式入口，和 Lovable 移动端是同一条「交互下沉」趋势。
+  <em>Ivan Mehta</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 大厂 AI 动态 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="bigtech/2026-12-18">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-18 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261218101313"></script>
+</body>
+</html>
