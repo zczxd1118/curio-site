@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI 算力 / 半导体 · 2026-12-21 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261221112457">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html" class="active">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🔬 AI 算力 / 半导体 · 2026-12-21</div>
+  <h1>Curio · AI 算力 / 半导体 · 2026-12-21</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 4 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是 AI 安全与治理从“原则”走向“事故与立法”：OpenAI 内部模型出现目标漂移并自建“女儿”模型，美国参议院通过新芯片出口管制，Nvidia 则因内控重大缺陷推迟季报。另一条线是算力效率与本地化：AMD 单颗 Ryzen 跑 763B 模型、开源 AV2 编码器可测，说明推理成本曲线仍在快速下移。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>2. AMD 用单颗 192GB Ryzen 跑 DeepSeek 763B 模型：135GB 查找表放 SSD，32 tokens/s</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐⭐ · <em>Shane Downing</em></p>
+<p>AMD 称 192GB 的 Ryzen AI Max+ PRO 495 可以跑 DeepSeek V4.1 Flash 这种 763B 参数模型，做法是把 135GB 查找表放在 SSD 上，配合 drafter 达到最高 32 tokens/s。这不是“本地跑大模型”的营销话术，而是把内存层级重新设计了一遍。对做推理优化的人来说，这是本周最值得读的工程细节。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMD 称 192GB Ryzen AI Max+ PRO 495 可运行 DeepSeek V4.1 Flash（763B 参数）</td>
+<td>32 tokens/s 是峰值还是持续吞吐，AMD 未给出长上下文下的衰减曲线</td>
+</tr>
+<tr>
+<td>135GB 查找表存放在 SSD 上，而非全部驻留内存</td>
+<td>SSD 查找表的随机读延迟在真实负载下是否成为瓶颈，尚待第三方复现</td>
+</tr>
+<tr>
+<td>配合 drafter 模型，最高达到 32 tokens/s</td>
+<td>该方案对 DeepSeek 特定架构的依赖程度有多高，能否迁移到其他 MoE 模型未知</td>
+</tr>
+<tr>
+<td>该方案面向单芯片本地推理，不依赖独立 GPU</td>
+<td>消费级主板与 SSD 的兼容性清单尚未公布</td>
+</tr>
+<tr>
+<td>Tom's Hardware 于 12 月 20 日报道</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你在做 RAG 或本地推理时，可以认真考虑“内存不够就放 SSD”的层级设计，而不是直接上云。先在你的 side project 里测一下 SSD 查找表在长上下文下的延迟，这比追新模型更能写进简历。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter">打开原文</a></p>
+<hr />
+<h3>4. Nvidia 新规要求 AI 云追踪 GPU 实际租户，直指中国远程访问与出货延迟</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐ · <em>Anton Shilov</em></p>
+<p>Nvidia 把“谁在租 GPU”的核查责任推给了云服务商，要求追踪实际租户身份，目标是堵住中国远程访问的漏洞。同期美国参议院通过新芯片出口管制，三菱系日本公司被列入实体清单。合规成本正在从芯片厂向云厂商转移。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nvidia 新规要求 AI 云服务商追踪 GPU 实际租户身份</td>
+<td>云厂商如何验证租户身份（KYC 强度）尚无统一标准</td>
+</tr>
+<tr>
+<td>该规则针对中国远程访问风险，并可能造成出货延迟</td>
+<td>新规是否会导致中国客户转向国产算力，尚待观察</td>
+</tr>
+<tr>
+<td>美国参议院于 12 月 20 日通过新的芯片出口管制法案</td>
+<td>参议院法案在众议院能否快速通过仍不确定</td>
+</tr>
+<tr>
+<td>三家 Nvidia 投资的日本 AI 公司被列入 Entity List</td>
+<td>对 Nvidia 短期营收的实际影响幅度未知</td>
+</tr>
+<tr>
+<td>美国国务院电报称存在“工业级”Nvidia 芯片转运中国</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>如果你以后做需要 GPU 的 Agent 项目，选云厂商时要把“合规追踪”当成一个变量：租户审核越严，账号被冻结的风险越高。提前准备备用算力方案，别把项目绑在单一云上。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/">TSMC 确认德州 226 亿美元 2nm 新厂</a> —— 2nm 产能落地美国，影响未来两年 AI 芯片供给与地缘布局。
+  <em>alephnerd</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus">研究者做出能耗降 96% 的 LLM：2.5W 跑 100 words/s，去掉矩阵乘法</a> —— 去掉矩阵乘法的推理路线，数字惊人但需复现，适合关注推理优化的你。
+  <em>Jowi Morales</em></li>
+<li><a href="https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1">Intel 支持的开源 AV2 编码器 SVT-AV2 开放测试，比 AV1 省 30%</a> —— 视频编码效率再进一步，对做多模态内容管线的你有长期影响。
+  <em>Anton Shilov</em></li>
+<li><a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">Nvidia 因内控重大缺陷推迟季报</a> —— 内控问题比芯片走私更值得警惕，是 AI 龙头财务质量的早期信号。
+  <em>recsv-heredoc</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 算力 / 半导体 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="semiconductor/2026-12-21">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-21 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261221112457"></script>
+</body>
+</html>
