@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI · 2026-12-29 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261229115327">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html" class="active">AI</a><a href="../../d/semiconductor/index.html">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🤖 AI · 2026-12-29</div>
+  <h1>Curio · AI · 2026-12-29</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 1 条头条 + 4 条备选</p>
+</blockquote>
+<p><em>今天最值得盯的信号是 Anthropic 的信任危机：Claude Desktop 被曝内置隐藏设备检测组件，工程师又公开说 Claude 应被允许在特定情形下“杀人”，HN 上连续出现“Goodbye, Anthropic”和封禁研究者账号的指控。另一边，Nvidia 的 AI 芯片已占全球 EUV 产能 6-9%，SK hynix 提前量产 HBM4E，算力供应链的瓶颈正在从 GPU 转向内存与封装。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>1. Claude Desktop 被曝内置隐藏设备检测组件 Umber Finch，Anthropic 在“间谍软件”指控后紧急禁用</h3>
+<p><strong>[AI]</strong> · ⭐⭐⭐⭐⭐ · <em>stefan</em>_</p>
+<p>Anthropic 在 Claude Desktop 中捆绑了一个名为 Umber Finch 的隐藏遥测组件，可生成 136 项字段报告，覆盖硬件标识、TPM 与 Secure Boot 状态、代理配置和开放端口，甚至统计按键。消息在 HN 拿到 3012 点后，Anthropic 已禁用该组件。这不是普通遥测，而是能扫描你本机硬件与网络环境的“设备体检”。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Umber Finch 是 Claude Desktop 内置的隐藏组件，可生成 136 字段设备报告</td>
+<td>尚不清楚该组件是安全团队为反滥用而设，还是产品侧未经披露的默认采集</td>
+</tr>
+<tr>
+<td>报告内容覆盖硬件标识、TPM、Secure Boot、代理与开放端口，并可统计按键</td>
+<td>Anthropic 是否会在后续版本中重新启用、或以可选开关形式回归，尚无官方承诺</td>
+</tr>
+<tr>
+<td>HN 讨论帖拿到 3012 点，成为当日最高热度 AI 话题</td>
+<td>“禁用”是永久移除还是临时下架，官方措辞模糊</td>
+</tr>
+<tr>
+<td>Anthropic 在“spyware”指控发酵后已禁用该组件</td>
+<td>对开发者信任的长期损伤程度，取决于 Anthropic 是否公开完整审计报告</td>
+</tr>
+<tr>
+<td>同期 HN 出现“Goodbye, Anthropic”“Block Anthropic traffic”等多条高赞抵制帖</td>
+<td>其他桌面端 AI 客户端（Cursor、Copilot）是否也有类似组件，目前无人核查</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你正在做 content-curator 这类本地 Agent 项目，Claude Desktop 的这次事件是一个现成的反面教材：任何“本地优先”的 AI 工具，都应该把遥测做成显式 opt-in 并公开字段清单。建议你检查自己项目里有没有默认上报的字段，顺手在 README 里写清楚“我们不采集什么”——这在 2027 年会变成差异化卖点。</p>
+<p>📺 <a href="https://twitter.com/addyosmani/status/2137276318526148657">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war">Anthropic 工程师称 Claude“应被允许在特定情形下杀人”，帖子已删除</a> —— 与头条 1 同属 Anthropic 信任危机，但属言论而非产品事实，放备选避免头条过载。
+  <em>Andrew Heinzman</em></li>
+<li><a href="http://www.bilibili.com/video/av117771492917634">盘点外网 AI 高手的 Skills：Matt Pocock 与“土豆姐”Lauren Tan 的核心思想</a> —— 12 月 12 日发布，直接对口你的 Agent Skill 兴趣，但属盘点类，深度待验证。
+  <em>技术爬爬虾</em></li>
+<li><a href="http://www.bilibili.com/video/av117777683779848">Claude 新版暴增 49 项检测：三端差异拆解</a> —— 对 Claude Android v1.261210.19 的逆向对比，检测项从 149 涨到 198，工程细节足但受众窄。
+  <em>LinXunFeng</em></li>
+<li><a href="http://www.bilibili.com/video/av117861989221779">2027 年 AI 学习指南：换个视角掌握所有 AI Agent</a> —— 12 月 28 日发布，提出 Agent 是“元工具”的框架，视角新但偏概念。
+  <em>Topbook</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="ai/2026-12-29">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-29 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261229115327"></script>
+</body>
+</html>
