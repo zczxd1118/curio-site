@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI · 2026-12-30 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20261230112815">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html" class="active">AI</a><a href="../../d/semiconductor/index.html">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🤖 AI · 2026-12-30</div>
+  <h1>Curio · AI · 2026-12-30</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 1 条头条 + 5 条备选</p>
+</blockquote>
+<p><em>今天最值得看的是两条线：一是 Nvidia 从卖铲子的人变成自己下场做前沿模型，Jensen Huang 亲口确认，这会重排 AI 产业链的利润分配；二是 TSMC 明年涨价 5-10%，叠加 Nvidia 吃掉全球 6-9% 的 EUV 产能，算力成本上行已经是明牌。对做 Agent 和 side project 的你，短期影响是 API 和云成本，长期影响是模型层竞争格局。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>5. 外网 AI 高手的 Skills 仓库拆解：Lauren Tan 和 Matt Pocock 怎么驾驭 Agent</h3>
+<p><strong>[AI]</strong> · ⭐⭐⭐⭐ · <em>技术爬爬虾</em></p>
+<p>技术爬爬虾盘点了 Lauren Tan（Poteto）和 Matt Pocock 的 Skills 仓库与核心思路。Matt 的 TypeScript 教程在 GitHub 拿到 34 万 Star，Poteto 的仓库也在中文区被反复引用。这是少见的、直接看别人怎么组织 Agent 能力的中文内容。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>视频拆解 Lauren Tan（Poteto）与 Matt Pocock 的 Skills 仓库</td>
+<td>两位高手的 Skills 组织方式是否适用于个人 side project，还是只适合大团队</td>
+</tr>
+<tr>
+<td>Matt Pocock 的 Total TypeScript 在 GitHub 获 34 万 Star</td>
+<td>视频是二手解读，原始仓库的细节需要自己看</td>
+</tr>
+<tr>
+<td>Poteto 的 Skills 仓库在中文区被广泛引用</td>
+<td>Skills 这套范式是否会随 Claude Code 版本更新而失效</td>
+</tr>
+<tr>
+<td>视频发布于 2026-12-12，播放量 62 万</td>
+<td>中文区对 Poteto 的引用是否过度放大了个案</td>
+</tr>
+<tr>
+<td>内容聚焦 Skills 组织方式与驾驭 AI 的核心思想</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你正在做 content-curator，这条直接对口——去看原始仓库，而不是只看视频。重点看他们怎么拆 Skill 边界、怎么处理上下文，这比任何「10 个最强工具」合集都有用。</p>
+<p>📺 <a href="http://www.bilibili.com/video/av117771492917634">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="http://www.bilibili.com/video/av116901594337479">Claude Code 暗藏监控后门？Unicode 隐写 + 时区检测拆解</a> —— 声称 Claude Code 用 Unicode 隐写标记中国用户，技术链路拆得细，但结论需自行验证，放备选。
+  <em>网络小白_Uncle城</em></li>
+<li><a href="http://www.bilibili.com/video/av117580048108571">Claude(Code) 桌面 APP 全攻略：顶级 Agent 软件长什么样</a> —— Claude Desktop 把 Code、Design、Cowork 收进一个客户端，适合看产品形态演进。
+  <em>技术爬爬虾</em></li>
+<li><a href="http://www.bilibili.com/video/av117100337236191">DeepSeek Harness 实测对比 Claude Code：差距比想象的大</a> —— 同一模型在不同 Harness 里效果差异明显，对做 Agent 工具链的人有参考价值。
+  <em>程序员晓刘</em></li>
+<li><a href="http://www.bilibili.com/video/av117861989221779">2027 年 AI 学习指南：换个视角掌握所有 AI Agent</a> —— 把 Agent 工具定义为「元工具」的框架，视角新但偏方法论，放备选。
+  <em>Topbook</em></li>
+<li><a href="http://www.bilibili.com/video/av117863398510543">盘点 2026 年 GitHub 50 大开源项目，附实机演示</a> —— 年度开源盘点，密度尚可，但属于合集类内容，优先级低于单点深度。
+  <em>技术爬爬虾</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="ai/2026-12-30">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2026-12-30 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20261230112815"></script>
+</body>
+</html>
