@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curio · AI 算力 / 半导体 · 2027-01-02 · Curio</title>
+<link rel="stylesheet" href="../../styles.css?v=20270102105952">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../../index.html">Curio<span class="dot">.</span></a>
+    <!-- 顶部导航不再展示领域 chip（避免重复 + 同步问题）；点 brand 回首页用卡片选 -->
+    <div class="nav-links" style="display:none"><a href="../../index.html">首页</a><a href="../../d/ai/index.html">AI</a><a href="../../d/semiconductor/index.html" class="active">AI 算力 / 半导体</a><a href="../../d/bigtech/index.html">大厂 AI 动态</a><a href="../../d/stock/index.html">股票</a><a href="../../d/finance-fed/index.html">金融</a><a href="../../d/tech-chip/index.html">电子信息与芯片</a></div>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <span class="search-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" class="search-input" id="curio-search" placeholder="搜索  ⌘K" autocomplete="off">
+        <div class="search-results" id="curio-search-results"></div>
+      </div>
+      <button class="subscribe-btn" id="subscribe-btn" title="订阅 Curio 邮件简报">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="sub-label">订阅</span>
+      </button>
+      <button class="theme-toggle" id="settings-btn" title="设置（评分链路）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" title="切换主题（深/浅色）">
+        <span class="icon-moon-default" style="display:inline-flex">
+          <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="icon-sun">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<aside class="toc" id="curio-toc">
+  <div class="toc-title">本期目录</div>
+  <div id="curio-toc-list"></div>
+</aside>
+
+<main>
+
+<div class="hero">
+  <div class="kicker">🔬 AI 算力 / 半导体 · 2027-01-02</div>
+  <h1>Curio · AI 算力 / 半导体 · 2027-01-02</h1>
+  <div class="meta">📖 主编点评</div>
+</div>
+<div class="content">
+<blockquote>
+<p>今日 2 条头条 + 5 条备选</p>
+</blockquote>
+<p><em>今天最重要的信号是 AI 算力格局松动：Google TPU 已占 AI 算力 25%+，Nvidia 份额首次明显下滑；同时 Anthropic 隐私风波升级为集体诉讼，本地 AI 与开源权重重新被认真讨论。对你来说，Agent 工具链的工程细节（Claude Code 配置、MCP 实战）仍是最高性价比的阅读方向。</em></p>
+<hr />
+<h2>🌟 今日精选</h2>
+<h3>1. Google TPU 拿下 AI 算力 25%+，Nvidia 份额首次明显下滑</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐⭐ · <em>Jake Roach</em></p>
+<p>Epoch AI 的估算显示，2026 年中 Google TPU 已占全球 AI 算力超过四分之一，Nvidia 从绝对垄断滑落到 62%。这是第一次有第三方数据把 TPU 列为 Nvidia 的主要竞争对手，而不是“备选方案”。算力供给从单极走向双极，会直接改变模型训练成本和云厂商议价能力。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epoch AI 估算 2026 年中 Google TPU 占 AI 算力 25% 以上</td>
+<td>TPU 份额是否可持续，取决于 Google 是否向外部客户大规模开放</td>
+</tr>
+<tr>
+<td>Nvidia 同期仍提供 62% 以上 AI 算力，但份额较此前下滑</td>
+<td>Nvidia 62% 的份额是否已触底，还是继续被侵蚀</td>
+</tr>
+<tr>
+<td>报告将 TPU 定位为 Nvidia 的主要竞争对手而非补充</td>
+<td>Epoch AI 的估算方法未完全公开，绝对值可能有偏差</td>
+</tr>
+<tr>
+<td>数据覆盖全球 AI 算力容量，非单一客户口径</td>
+<td>AMD MI 系列与自研 ASIC 是否会在 2027 年加入同一量级竞争</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你做 Agent 项目时，推理成本会越来越受“用哪家算力”影响。建议关注 Gemini API 与 TPU 的定价联动——如果 TPU 份额继续涨，Google 有空间打价格战，你的 side project 可以优先把 Gemini 作为低成本推理后端。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute">打开原文</a></p>
+<hr />
+<h3>5. Anthropic 隐私风波把“本地跑 AI”推上台面：2027 开源权重 vs 云端模型之战</h3>
+<p><strong>[AI 算力 / 半导体]</strong> · ⭐⭐⭐⭐ · <em>Sayem Ahmed</em></p>
+<p>Anthropic 的隐私争议正在变成一场关于“AI 该跑在哪”的公开辩论。文章把本地 AI 的成本、监管和实际可行性摆在一起，认为 2027 年会是开源权重与云端模型正面竞争的一年。这不是技术路线之争，是信任和合规之争。</p>
+<table>
+<thead>
+<tr>
+<th>✅ 已确认</th>
+<th>⚖️ 尚属判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anthropic 隐私风波持续发酵，引发本地 AI 讨论</td>
+<td>本地模型的性能差距在 2027 年能否缩小到可接受范围</td>
+</tr>
+<tr>
+<td>文章将 2027 年定位为开源权重与云端模型的关键竞争年</td>
+<td>企业客户的实际迁移意愿尚未有数据支撑</td>
+</tr>
+<tr>
+<td>本地 AI 的可行性受监管和成本双重约束</td>
+<td>开源权重模型的合规责任归属仍不清晰</td>
+</tr>
+<tr>
+<td>讨论背景是 Claude Desktop 遥测争议</td>
+<td>硬件成本（消费级 GPU）是否足以支撑本地推理</td>
+</tr>
+</tbody>
+</table>
+<p><strong>📖 主编点评</strong></p>
+<p>你手上有电子信息工程的硬件背景，本地推理对你不是黑盒。建议花一个周末实测一个 4B-8B 开源模型在你机器上的推理速度和效果，作为 content-curator 的备用后端——既练手，也是简历上“端侧 AI”的实锤。</p>
+<p>📺 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models">打开原文</a></p>
+<hr />
+<h2>📋 备选阅读</h2>
+<ul>
+<li><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia 的 AI 芯片用了全球 6-9% 的 EUV 产能，2023 年才 1%</a> —— Epoch AI 的数据洞察，量化了 Nvidia 对 EUV 产能的占用，是理解算力瓶颈的好素材。
+  <em>acossta</em></li>
+<li><a href="https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/">TSMC 计划明年涨价 5%-10%</a> —— 代工涨价会传导到消费电子和 AI 芯片成本，影响面广但属预期内消息。
+  <em>giuliomagnifico</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers">中国发布完整 AI 法草案：81 条，含对外国限制的反制条款</a> —— 81 条草案覆盖 LLM 护栏和境外服务商监管，对国内 AI 产品合规有长期影响，但尚属草案阶段。
+  <em>Jowi Morales</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027">NSA、CISA、NIST 确认 AI 发现了公钥密码学弱点</a> —— Chrome 和 Firefox 计划 2027 年 3 月前弃用 P-256 证书，安全领域的大事，但离你的日常项目较远。
+  <em>Andrew Heinzman</em></li>
+<li><a href="https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect">Oracle 430 亿美元密歇根数据中心 12 年免税被法院叫停</a> —— AI 数据中心的地方补贴开始遭遇司法阻力，是“数据中心 backlash”的延续。
+  <em>Oliver Haslam</em></li>
+</ul>
+<hr />
+<h2>💬 觉得 AI 算力 / 半导体 这期怎么样？</h2>
+<p><a href="https://github.com/zczxd1118/curio-app/issues/new?labels=curio-feedback">提一条反馈 Issue</a> 让 Agent 下次调整。</p>
+</div>
+
+    <div class="feedback" data-issue-id="semiconductor/2027-01-02">
+      <h2>📝 本期反馈</h2>
+      <p class="desc">下次 Agent 跑前会读这段，用来调整搜索关键词、打分倾向。</p>
+
+      <div class="fallback-notice" style="display:none">
+        反馈需要后端支持。运行 <code>python server.py</code>，然后用 <code>http://localhost:8765/</code> 打开本页。
+      </div>
+
+      
+
+      <div class="long-term">
+        <label>最近更关注</label>
+        <input type="text" id="lt-more" placeholder="如：AI Agent 实战 / 半导体先进制程 / 美股期权策略">
+
+        <label>最近不太关注</label>
+        <input type="text" id="lt-less" placeholder="如：纯产品更新 / 概念股炒作">
+
+        <label>报道笔法（这是新尝试，重点反馈）</label>
+        <input type="text" id="lt-format" placeholder="如：二栏太多 / 时间线很好 / 想看更多引述">
+      </div>
+
+      <div class="fb-submit">
+        <button class="btn-primary fb-submit-btn">提交反馈</button>
+        <span class="fb-status">未提交</span>
+      </div>
+    </div>
+
+</main>
+
+<footer>
+  Curio v0.9 · 2027-01-02 · 由你和 AI 共同策展 · <a href="https://github.com/zczxd1118/curio-app" target="_blank" rel="noopener" style="color:inherit;opacity:0.6">zxd</a>
+</footer>
+
+<script>
+window.CURIO_REL_ROOT = "../../";
+window.CURIO_API_BASE = "https://api.curioradar.fun";
+window.CURIO_GH_REPO = "zczxd1118/curio-app";
+</script>
+<script src="../../app.js?v=20270102105952"></script>
+</body>
+</html>
